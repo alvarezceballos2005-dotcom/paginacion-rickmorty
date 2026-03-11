@@ -1,0 +1,63 @@
+body {
+  font-family: Arial;
+  background: #141e30;
+  color: white;
+  text-align: center;
+}
+
+.filters {
+  margin: 20px;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #243b55;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+}
+
+.card-content {
+  padding: 10px;
+}
+
+.alive {
+  color: #00ff00;
+}
+.dead {
+  color: #ff4d4d;
+}
+.unknown {
+  color: #ccc;
+}
+
+.loader {
+  font-size: 20px;
+  margin: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.pagination {
+  margin: 20px;
+}

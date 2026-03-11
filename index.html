@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rick and Morty API</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Personajes Rick and Morty</h1>
+    </header>
+
+    <section class="filters">
+      <input type="text" id="search" placeholder="Buscar personaje" />
+
+      <label for="status">Estado del personaje:</label>
+      <select id="status">
+        <option value="">Estado</option>
+        <option value="alive">Vivo</option>
+        <option value="dead">Muerto</option>
+        <option value="unknown">Desconocido</option>
+      </select>
+
+      <label for="limit">Personajes por página:</label>
+      <select id="limit">
+        <option value="5">5 por página</option>
+        <option value="10">10 por página</option>
+        <option value="20">20 por página</option>
+      </select>
+      <button onclick="buscar()">Buscar</button>
+    </section>
+
+    <div class="pagination">
+      <button onclick="primeraPagina()">Primera</button>
+      <button onclick="paginaAnterior()">Anterior</button>
+      <button onclick="saltarPaginas(-2)">-2</button>
+
+      <span id="pageInfo"></span>
+
+      <button onclick="saltarPaginas(2)">+2</button>
+      <button onclick="paginaSiguiente()">Siguiente</button>
+      <button onclick="ultimaPagina()">Última</button>
+    </div>
+
+    <div id="loader" class="loader hidden">Cargando...</div>
+
+    <section id="characters" class="grid"></section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
